@@ -1,0 +1,10 @@
+{
+    "name":"lake",
+    "heat":0.52,
+    "humidity":0.55,
+    "height":0.25,
+    "color":[0.25, 0.25, 1.0],
+    "resources":{
+        "water":1
+    }
+}

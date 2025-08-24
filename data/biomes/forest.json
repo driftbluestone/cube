@@ -1,0 +1,11 @@
+{
+    "name":"forest",
+    "heat":0.53,
+    "humidity":0.55,
+    "height":0.52,
+    "color":[0.0, 1.0, 0.0],
+    "resources":{
+        "wood":0.9,
+        "water":0.3
+    }
+}

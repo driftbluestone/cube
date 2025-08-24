@@ -1,0 +1,10 @@
+{
+    "name":"desert",
+    "heat":0.58,
+    "humidity":0.40,
+    "height":0.52,
+    "color":[1.0, 1.0, 0.0],
+    "resources":{
+        "sand":1
+    }
+}

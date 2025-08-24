@@ -1,0 +1,7 @@
+{
+    "size":512,
+    "scale":32,
+    "octaves":4,
+    "lacunarity":2.0,
+    "gain":0.5
+}

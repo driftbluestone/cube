@@ -1,0 +1,22 @@
+{
+    "name":"earth",
+    "seed":false,
+    "noise":"earth",
+    "gravity":0,
+    "pressure":0,
+    "radiation":0,
+    "biomes":["desert","forest","lake","mountain"],
+    "day_cycle":{
+        "tidal_locked":false,
+        "day_length":0,
+        "day_temp":0,
+        "night_temp":0
+    },
+    "atmosphere":{
+        "nitrogen":0.78,
+        "oxygen":0.21,
+        "argon":0.009,
+        "carbon_dioxide":0.0004,
+        "water_vapor":0.0006
+    }
+}

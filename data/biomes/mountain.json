@@ -1,0 +1,10 @@
+{
+    "name":"mountain",
+    "heat":0.50,
+    "humidity":0.52,
+    "height":0.7,
+    "color":[0.25, 0.25, 0.25],
+    "resources":{
+        "stone":1
+    }
+}

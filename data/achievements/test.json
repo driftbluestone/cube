@@ -1,0 +1,7 @@
+{
+    "name":"Fighter",
+    "description":"",
+    "type":"stat",
+    "tiered":true,
+    "tiers":[1, 5, 10, 20, 50, 100]
+}
